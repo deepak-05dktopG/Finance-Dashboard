@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import './App.css';
 import { useTransactions } from './hooks/useTransactions';
 import { useRole } from './hooks/useRole';
+import { useDarkMode } from './hooks/useDarkMode';
 import Header from './components/Header/Header';
 import Dashboard from './components/Dashboard/Dashboard';
 import Transactions from './components/Transactions/Transactions';
@@ -10,11 +11,12 @@ import Insights from './components/Insights/Insights';
 function App() {
   const transactionsHook = useTransactions();
   const roleHook = useRole();
+  const darkModeHook = useDarkMode();
   const [activeTab, setActiveTab] = useState('dashboard');
 
   return (
     <div className="app">
-      <Header role={roleHook} />
+      <Header role={roleHook} transactions={transactionsHook} darkMode={darkModeHook} />
       
       <div className="container-fluid main-content">
         <div className="row">

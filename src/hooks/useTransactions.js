@@ -12,7 +12,11 @@ export function useTransactions() {
   const [filters, setFilters] = useState({
     searchText: '',
     selectedCategory: 'all',
-    selectedType: 'all'
+    selectedType: 'all',
+    dateFrom: '',
+    dateTo: '',
+    amountFrom: '',
+    amountTo: ''
   });
   const [sortBy, setSortBy] = useState('date-desc');
 
@@ -68,6 +72,13 @@ export function useTransactions() {
   }, []);
 
   /**
+   * Delete all transactions (reset data)
+   */
+  const deleteAllTransactions = useCallback(() => {
+    setTransactions([]);
+  }, []);
+
+  /**
    * Get all unique categories from transactions
    */
   const getAllCategories = useCallback(() => {
@@ -98,6 +109,29 @@ export function useTransactions() {
     // Apply type filter
     if (filters.selectedType !== 'all') {
       result = result.filter(t => t.type === filters.selectedType);
+    }
+
+    // Apply date from filter
+    if (filters.dateFrom) {
+      const fromDate = new Date(filters.dateFrom);
+      result = result.filter(t => t.date >= fromDate);
+    }
+
+    // Apply date to filter
+    if (filters.dateTo) {
+      const toDate = new Date(filters.dateTo);
+      toDate.setHours(23, 59, 59, 999); // Include entire day
+      result = result.filter(t => t.date <= toDate);
+    }
+
+    // Apply amount from filter
+    if (filters.amountFrom !== '' && filters.amountFrom !== null && filters.amountFrom !== undefined) {
+      result = result.filter(t => t.amount >= filters.amountFrom);
+    }
+
+    // Apply amount to filter
+    if (filters.amountTo !== '' && filters.amountTo !== null && filters.amountTo !== undefined) {
+      result = result.filter(t => t.amount <= filters.amountTo);
     }
 
     // Apply sorting
@@ -236,6 +270,7 @@ export function useTransactions() {
     addTransaction,
     editTransaction,
     deleteTransaction,
+    deleteAllTransactions,
     getFilteredTransactions,
     getAllCategories,
     getSummary,

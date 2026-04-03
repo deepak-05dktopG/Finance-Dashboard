@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import './Transactions.css';
 import TransactionFilters from './TransactionFilters';
+import AdvancedFilters from './AdvancedFilters';
 import TransactionsList from './TransactionsList';
 import TransactionForm from './TransactionForm';
 
@@ -44,6 +45,12 @@ function Transactions({ transactions, role }) {
       <TransactionFilters
         transactions={transactions}
         allCategories={transactions.getAllCategories()}
+      />
+
+      {/* Advanced Filters */}
+      <AdvancedFilters
+        filters={transactions.filters}
+        setFilters={transactions.setFilters}
       />
 
       {/* Transaction List */}

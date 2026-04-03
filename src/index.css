@@ -227,3 +227,100 @@ html {
     transform: translateY(0);
   }
 }
+
+/* Dark Mode Styles */
+:root.dark-mode {
+  --primary-color: #60a5fa;
+  --success-color: #34d399;
+  --danger-color: #f87171;
+  --warning-color: #fbbf24;
+  --gray-50: #f9fafb;
+  --gray-100: #1f2937;
+  --gray-200: #374151;
+  --gray-300: #4b5563;
+  --gray-600: #9ca3af;
+  --gray-700: #d1d5db;
+  --gray-900: #f0f0f0;
+}
+
+:root.dark-mode body {
+  background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
+  color: #f0f0f0;
+}
+
+:root.dark-mode .card {
+  background: rgba(31, 41, 55, 0.95);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+:root.dark-mode .form-control {
+  background-color: #1f2937;
+  border-color: #374151;
+  color: #f0f0f0;
+}
+
+:root.dark-mode .form-control:focus {
+  background-color: #1f2937;
+  border-color: #60a5fa;
+  color: #f0f0f0;
+}
+
+:root.dark-mode .btn-outline-secondary {
+  border-color: #4b5563;
+  color: #d1d5db;
+}
+
+:root.dark-mode .btn-outline-secondary:hover {
+  background-color: #374151;
+  border-color: #4b5563;
+  color: #f0f0f0;
+}
+
+:root.dark-mode .dropdown-menu {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+:root.dark-mode .dropdown-item {
+  color: #d1d5db;
+}
+
+:root.dark-mode .dropdown-item:hover,
+:root.dark-mode .dropdown-item:focus {
+  background-color: #374151;
+  color: #f0f0f0;
+}
+
+:root.dark-mode .dropdown-divider {
+  border-color: #374151;
+}
+
+:root.dark-mode .empty-state-icon {
+  color: #4b5563;
+}
+
+:root.dark-mode .empty-state-title {
+  color: #d1d5db;
+}
+
+:root.dark-mode .empty-state-text {
+  color: #9ca3af;
+}
+
+:root.dark-mode .header {
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+  border-bottom-color: #374151;
+}
+
+:root.dark-mode h1, :root.dark-mode h2, :root.dark-mode h3, :root.dark-mode h4, :root.dark-mode h5, :root.dark-mode h6 {
+  color: #f0f0f0;
+}
+
+:root.dark-mode .text-muted {
+  color: #9ca3af;
+}
+
+/* Smooth dark mode transition */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}

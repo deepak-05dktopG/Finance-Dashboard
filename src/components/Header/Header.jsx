@@ -1,6 +1,7 @@
 import './Header.css';
+import DataManagement from '../DataManagement';
 
-function Header({ role }) {
+function Header({ role, transactions, darkMode }) {
   return (
     <header className="header">
       <div className="header-container">
@@ -13,6 +14,17 @@ function Header({ role }) {
         </div>
 
         <div className="header-right">
+          <DataManagement transactions={transactions} />
+
+          <button
+            onClick={darkMode.toggleDarkMode}
+            className="btn btn-outline-secondary"
+            title={darkMode.isDarkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+            aria-label="Toggle dark mode"
+          >
+            {darkMode.isDarkMode ? '☀️ Light' : '🌙 Dark'}
+          </button>
+
           <div className="role-selector">
             <label htmlFor="roleSelect" className="role-label">
               Current Role:
