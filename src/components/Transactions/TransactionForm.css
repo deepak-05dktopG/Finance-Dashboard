@@ -23,6 +23,11 @@
   animation: slideUp 0.3s ease;
 }
 
+html.dark-mode .modal-content {
+  background: #1f2937 !important;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5) !important;
+}
+
 @keyframes slideUp {
   from {
     transform: translateY(20px);
@@ -87,6 +92,10 @@
   margin-bottom: 8px;
 }
 
+html.dark-mode .form-group label {
+  color: #9ca3af !important;
+}
+
 .form-group .form-control {
   width: 100%;
   padding: 10px 12px;
@@ -95,6 +104,12 @@
   font-size: 14px;
   font-family: inherit;
   transition: all 0.3s ease;
+}
+
+html.dark-mode .form-group .form-control {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+  color: #e5e7eb !important;
 }
 
 .form-group .form-control:focus {

@@ -21,6 +21,11 @@
   border-left: 4px solid transparent;
 }
 
+html.dark-mode .insight-card {
+  background: rgba(31, 41, 55, 0.95) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+}
+
 .insight-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
@@ -68,11 +73,19 @@
   margin: 0 0 4px 0;
 }
 
+html.dark-mode .insight-title {
+  color: #9ca3af !important;
+}
+
 .insight-data {
   font-size: 15px;
   font-weight: 600;
   color: #1f2937;
   margin: 0;
+}
+
+html.dark-mode .insight-data {
+  color: #f0f0f0 !important;
 }
 
 .detailed-insights {
@@ -87,6 +100,11 @@
   margin-bottom: 16px;
 }
 
+html.dark-mode .insight-detail-card {
+  background: rgba(31, 41, 55, 0.95) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+}
+
 .detail-title {
   font-size: 16px;
   font-weight: 600;
@@ -95,6 +113,11 @@
   margin-bottom: 16px;
   padding-bottom: 12px;
   border-bottom: 2px solid #f3f4f6;
+}
+
+html.dark-mode .detail-title {
+  color: #f0f0f0 !important;
+  border-bottom-color: #374151 !important;
 }
 
 .category-list {
@@ -113,9 +136,17 @@
   transition: all 0.3s ease;
 }
 
+html.dark-mode .category-item {
+  background: rgba(96, 165, 250, 0.1) !important;
+}
+
 .category-item:hover {
   background: #f3f4f6;
   transform: translateX(4px);
+}
+
+html.dark-mode .category-item:hover {
+  background: rgba(96, 165, 250, 0.2) !important;
 }
 
 .category-rank {

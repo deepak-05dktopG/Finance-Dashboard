@@ -9,9 +9,18 @@
   overflow: hidden;
 }
 
+html.dark-mode .transactions-list {
+  background: rgba(31, 41, 55, 0.95) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+}
+
 .transaction-row {
   border-bottom: 1px solid #f3f4f6;
   transition: all 0.3s ease;
+}
+
+html.dark-mode .transaction-row {
+  border-bottom-color: #374151 !important;
 }
 
 .transaction-row:last-child {
@@ -52,6 +61,11 @@
   white-space: nowrap;
 }
 
+html.dark-mode .transaction-date {
+  color: #d1d5db !important;
+  background: #374151 !important;
+}
+
 .transaction-category {
   font-size: 12px;
   font-weight: 600;
@@ -60,11 +74,19 @@
   letter-spacing: 0.3px;
 }
 
+html.dark-mode .transaction-category {
+  color: #60a5fa !important;
+}
+
 .transaction-description {
   font-size: 14px;
   font-weight: 500;
   color: #1f2937;
   word-break: break-word;
+}
+
+html.dark-mode .transaction-description {
+  color: #e5e7eb !important;
 }
 
 .col-middle {
@@ -123,11 +145,20 @@
   border-top: 1px solid #f3f4f6;
 }
 
+html.dark-mode .transactions-summary {
+  background: rgba(31, 41, 55, 0.8) !important;
+  border-top-color: #374151 !important;
+}
+
 .summary-text {
   font-size: 12px;
   color: #6b7280;
   margin: 0;
   font-weight: 500;
+}
+
+html.dark-mode .summary-text {
+  color: #d1d5db !important;
 }
 
 @media (max-width: 768px) {

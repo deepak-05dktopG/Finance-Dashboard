@@ -6,12 +6,21 @@
   margin-bottom: 24px;
 }
 
+html.dark-mode .filters-card {
+  background: rgba(31, 41, 55, 0.95) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+}
+
 .filters-title {
   font-size: 16px;
   font-weight: 600;
   color: #1f2937;
   margin-bottom: 16px;
   margin-top: 0;
+}
+
+html.dark-mode .filters-title {
+  color: #f0f0f0 !important;
 }
 
 .filter-row {
@@ -34,6 +43,10 @@
   margin-bottom: 6px;
 }
 
+html.dark-mode .filter-group label {
+  color: #9ca3af !important;
+}
+
 .filter-input,
 .filter-select {
   padding: 10px 12px;
@@ -42,6 +55,13 @@
   font-size: 14px;
   font-family: inherit;
   transition: all 0.3s ease;
+}
+
+html.dark-mode .filter-input,
+html.dark-mode .filter-select {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+  color: #e5e7eb !important;
 }
 
 .filter-input:focus,

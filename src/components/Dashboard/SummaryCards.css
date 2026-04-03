@@ -14,21 +14,14 @@
   border-left: 4px solid transparent;
 }
 
+html.dark-mode .summary-card {
+  background: rgba(31, 41, 55, 0.95) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+}
+
 .summary-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
-}
-
-.summary-card-primary {
-  border-left-color: #3b82f6;
-}
-
-.summary-card-success {
-  border-left-color: #10b981;
-}
-
-.summary-card-danger {
-  border-left-color: #ef4444;
 }
 
 .card-icon {
@@ -43,12 +36,24 @@
   flex-shrink: 0;
 }
 
+html.dark-mode .card-icon {
+  background: rgba(96, 165, 250, 0.2) !important;
+}
+
 .summary-card-success .card-icon {
   background: rgba(16, 185, 129, 0.1);
 }
 
+html.dark-mode .summary-card-success .card-icon {
+  background: rgba(52, 211, 153, 0.2) !important;
+}
+
 .summary-card-danger .card-icon {
   background: rgba(239, 68, 68, 0.1);
+}
+
+html.dark-mode .summary-card-danger .card-icon {
+  background: rgba(248, 113, 113, 0.2) !important;
 }
 
 .card-content {
@@ -64,6 +69,10 @@
   margin: 0 0 8px 0;
 }
 
+html.dark-mode .card-title {
+  color: #9ca3af !important;
+}
+
 .card-amount {
   font-size: 24px;
   font-weight: 700;
@@ -71,12 +80,24 @@
   margin: 0 0 4px 0;
 }
 
+html.dark-mode .card-amount {
+  color: #f0f0f0 !important;
+}
+
 .summary-card-success .card-amount {
   color: #10b981;
 }
 
+html.dark-mode .summary-card-success .card-amount {
+  color: #34d399 !important;
+}
+
 .summary-card-danger .card-amount {
   color: #ef4444;
+}
+
+html.dark-mode .summary-card-danger .card-amount {
+  color: #f87171 !important;
 }
 
 .card-description {
@@ -85,19 +106,6 @@
   margin: 0;
 }
 
-@media (max-width: 768px) {
-  .summary-card {
-    padding: 16px;
-    gap: 12px;
-  }
-
-  .card-icon {
-    font-size: 24px;
-    width: 50px;
-    height: 50px;
-  }
-
-  .card-amount {
-    font-size: 18px;
-  }
+html.dark-mode .card-description {
+  color: #d1d5db !important;
 }
