@@ -243,84 +243,208 @@ html {
   --gray-900: #f0f0f0;
 }
 
-:root.dark-mode body {
-  background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
-  color: #f0f0f0;
+/* Body dark mode */
+html.dark-mode {
+  background: #111827;
 }
 
-:root.dark-mode .card {
-  background: rgba(31, 41, 55, 0.95);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+html.dark-mode body {
+  background: linear-gradient(135deg, #111827 0%, #1f2937 100%) !important;
+  color: #f0f0f0 !important;
 }
 
-:root.dark-mode .form-control {
-  background-color: #1f2937;
-  border-color: #374151;
-  color: #f0f0f0;
+/* Text elements */
+html.dark-mode h1, 
+html.dark-mode h2, 
+html.dark-mode h3, 
+html.dark-mode h4, 
+html.dark-mode h5, 
+html.dark-mode h6 {
+  color: #f0f0f0 !important;
 }
 
-:root.dark-mode .form-control:focus {
-  background-color: #1f2937;
-  border-color: #60a5fa;
-  color: #f0f0f0;
+html.dark-mode p,
+html.dark-mode span,
+html.dark-mode div,
+html.dark-mode label {
+  color: #e5e7eb !important;
 }
 
-:root.dark-mode .btn-outline-secondary {
-  border-color: #4b5563;
-  color: #d1d5db;
+html.dark-mode .text-muted {
+  color: #9ca3af !important;
 }
 
-:root.dark-mode .btn-outline-secondary:hover {
-  background-color: #374151;
-  border-color: #4b5563;
-  color: #f0f0f0;
+/* Cards and containers */
+html.dark-mode .card {
+  background: rgba(31, 41, 55, 0.95) !important;
+  color: #e5e7eb !important;
+  border-color: #374151 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
 }
 
-:root.dark-mode .dropdown-menu {
-  background-color: #1f2937;
-  border-color: #374151;
+html.dark-mode .section-title {
+  color: #f0f0f0 !important;
+  border-bottom-color: #374151 !important;
 }
 
-:root.dark-mode .dropdown-item {
-  color: #d1d5db;
+/* Form elements */
+html.dark-mode .form-control {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+  color: #e5e7eb !important;
 }
 
-:root.dark-mode .dropdown-item:hover,
-:root.dark-mode .dropdown-item:focus {
-  background-color: #374151;
-  color: #f0f0f0;
+html.dark-mode .form-control::placeholder {
+  color: #9ca3af !important;
 }
 
-:root.dark-mode .dropdown-divider {
-  border-color: #374151;
+html.dark-mode .form-control:focus {
+  background-color: #1f2937 !important;
+  border-color: #60a5fa !important;
+  color: #e5e7eb !important;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1) !important;
 }
 
-:root.dark-mode .empty-state-icon {
-  color: #4b5563;
+/* Select dropdowns */
+html.dark-mode select,
+html.dark-mode select.form-control {
+  background: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld0JveD0iMCAwIDEyIDEyIj48cGF0aCBmaWxsPSIjZTVlN2ViIiBkPSJNMTAgNEwyIDhsLS41LS41TDEwIDNsLTEgMXoiLz48L3N2Zz4=") no-repeat right 10px center \!important;
+  padding-right: 30px \!important;
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+  color: #e5e7eb !important;
 }
 
-:root.dark-mode .empty-state-title {
-  color: #d1d5db;
+/* Buttons */
+html.dark-mode .btn-outline-secondary {
+  border-color: #4b5563 !important;
+  color: #d1d5db !important;
 }
 
-:root.dark-mode .empty-state-text {
-  color: #9ca3af;
+html.dark-mode .btn-outline-secondary:hover {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+  color: #f0f0f0 !important;
 }
 
-:root.dark-mode .header {
-  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
-  border-bottom-color: #374151;
+html.dark-mode .btn-primary {
+  background-color: #3b82f6 !important;
+  border-color: #3b82f6 !important;
 }
 
-:root.dark-mode h1, :root.dark-mode h2, :root.dark-mode h3, :root.dark-mode h4, :root.dark-mode h5, :root.dark-mode h6 {
-  color: #f0f0f0;
+html.dark-mode .btn-primary:hover {
+  background-color: #60a5fa !important;
+  border-color: #60a5fa !important;
 }
 
-:root.dark-mode .text-muted {
-  color: #9ca3af;
+html.dark-mode .btn-secondary {
+  background-color: #374151 !important;
+  border-color: #374151 !important;
+  color: #e5e7eb !important;
+}
+
+html.dark-mode .btn-secondary:hover {
+  background-color: #4b5563 !important;
+  border-color: #4b5563 !important;
+}
+
+html.dark-mode .btn-danger {
+  background-color: #f87171 !important;
+  border-color: #f87171 !important;
+}
+
+/* Dropdowns */
+html.dark-mode .dropdown-menu {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+}
+
+html.dark-mode .dropdown-item {
+  color: #d1d5db !important;
+}
+
+html.dark-mode .dropdown-item:hover,
+html.dark-mode .dropdown-item:focus {
+  background-color: #374151 !important;
+  color: #f0f0f0 !important;
+}
+
+html.dark-mode .dropdown-divider {
+  border-color: #374151 !important;
+}
+
+/* Table styling */
+html.dark-mode table,
+html.dark-mode tbody,
+html.dark-mode th,
+html.dark-mode td {
+  border-color: #374151 !important;
+}
+
+html.dark-mode th {
+  background-color: #1f2937 !important;
+  color: #f0f0f0 !important;
+}
+
+html.dark-mode td {
+  color: #e5e7eb !important;
+}
+
+html.dark-mode tbody tr:hover {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Header */
+html.dark-mode .header {
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%) !important;
+  border-bottom-color: #374151 !important;
+  color: #f0f0f0 !important;
+}
+
+html.dark-mode .header-title {
+  color: #f0f0f0 !important;
+}
+
+html.dark-mode .header-subtitle {
+  color: #9ca3af !important;
+}
+
+html.dark-mode .logo-icon {
+  filter: brightness(1.2);
+}
+
+/* Badges */
+html.dark-mode .badge-admin {
+  background-color: #1e40af !important;
+  color: #bfdbfe !important;
+}
+
+html.dark-mode .badge-viewer {
+  background-color: #7c2d12 !important;
+  color: #fed7aa !important;
+}
+
+/* Empty states */
+html.dark-mode .empty-state-icon {
+  color: #4b5563 !important;
+}
+
+html.dark-mode .empty-state-title {
+  color: #d1d5db !important;
+}
+
+html.dark-mode .empty-state-text {
+  color: #9ca3af !important;
+}
+
+/* Chart containers */
+html.dark-mode .recharts-wrapper {
+  filter: brightness(0.95);
 }
 
 /* Smooth dark mode transition */
+html,
+body,
 * {
   transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }

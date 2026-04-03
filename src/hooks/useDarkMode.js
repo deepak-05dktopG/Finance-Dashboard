@@ -26,11 +26,16 @@ export function useDarkMode() {
   useEffect(() => {
     if (!mounted) return;
     
+    const htmlElement = document.documentElement;
+    
     if (isDarkMode) {
-      document.documentElement.classList.add('dark-mode');
+      htmlElement.classList.add('dark-mode');
+      htmlElement.setAttribute('data-theme', 'dark');
     } else {
-      document.documentElement.classList.remove('dark-mode');
+      htmlElement.classList.remove('dark-mode');
+      htmlElement.setAttribute('data-theme', 'light');
     }
+    
     localStorage.setItem('finance_dashboard_theme', isDarkMode ? 'dark' : 'light');
   }, [isDarkMode, mounted]);
 
