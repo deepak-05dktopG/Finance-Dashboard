@@ -230,7 +230,7 @@ html {
 }
 
 /* Dark Mode Styles */
-:root.dark-mode {
+html.dark-mode {
   --primary-color: #60a5fa;
   --success-color: #34d399;
   --danger-color: #f87171;
@@ -267,7 +267,11 @@ html.dark-mode h6 {
 html.dark-mode p,
 html.dark-mode span,
 html.dark-mode div,
-html.dark-mode label {
+html.dark-mode label,
+html.dark-mode a,
+html.dark-mode li,
+html.dark-mode td,
+html.dark-mode th {
   color: #e5e7eb !important;
 }
 
@@ -441,6 +445,41 @@ html.dark-mode .empty-state-text {
 /* Chart containers */
 html.dark-mode .recharts-wrapper {
   filter: brightness(0.95);
+}
+
+/* Text utilities & common classes */
+html.dark-mode .btn-text {
+  color: #e5e7eb !important;
+}
+
+html.dark-mode .summary-title,
+html.dark-mode .summary-value,
+html.dark-mode .summary-label {
+  color: #e5e7eb !important;
+}
+
+html.dark-mode .category-label,
+html.dark-mode .transaction-category,
+html.dark-mode .transaction-type,
+html.dark-mode .transaction-date,
+html.dark-mode .transaction-description {
+  color: #e5e7eb !important;
+}
+
+html.dark-mode .insight-title,
+html.dark-mode .insight-value,
+html.dark-mode .insight-label {
+  color: #e5e7eb !important;
+}
+
+html.dark-mode .filter-label,
+html.dark-mode .role-label {
+  color: #d1d5db !important;
+}
+
+/* Ensure all text is readable */
+html.dark-mode * {
+  caret-color: #60a5fa !important;
 }
 
 /* Smooth dark mode transition */

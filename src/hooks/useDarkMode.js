@@ -43,15 +43,18 @@ export function useDarkMode() {
   // Apply theme changes when isDarkMode updates
   useEffect(() => {
     const htmlElement = document.documentElement;
+    const bodyElement = document.body;
     
     if (isDarkMode) {
       htmlElement.classList.add('dark-mode');
       htmlElement.setAttribute('data-theme', 'dark');
-      document.body.style.background = 'linear-gradient(135deg, #111827 0%, #1f2937 100%)';
+      bodyElement.style.background = 'linear-gradient(135deg, #111827 0%, #1f2937 100%)';
+      bodyElement.style.color = '#f0f0f0';
     } else {
       htmlElement.classList.remove('dark-mode');
       htmlElement.setAttribute('data-theme', 'light');
-      document.body.style.background = 'linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%)';
+      bodyElement.style.background = 'linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%)';
+      bodyElement.style.color = '#111827';
     }
     
     localStorage.setItem('finance_dashboard_theme', isDarkMode ? 'dark' : 'light');
