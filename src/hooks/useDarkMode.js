@@ -6,38 +6,56 @@
 import { useState, useEffect, useCallback } from 'react';
 
 export function useDarkMode() {
-  const [isDarkMode, setIsDarkModeState] = useState(false);
-  const [mounted, setMounted] = useState(false);
-
-  // Load theme preference on mount
-  useEffect(() => {
-    setMounted(true);
+  const [isDarkMode, setIsDarkModeState] = useState(() => {
+    // Initialize with saved theme immediately
     const savedTheme = localStorage.getItem('finance_dashboard_theme');
     if (savedTheme) {
-      setIsDarkModeState(savedTheme === 'dark');
-    } else {
-      // Check system preference
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      setIsDarkModeState(prefersDark);
+      return savedTheme === 'dark';
     }
-  }, []);
+    // Check system preference
+    if (typeof window !== 'undefined') {
+      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    return false;
+  });
+  
+  const [mounted, setMounted] = useState(false);
 
-  // Apply theme to DOM
+  // Apply initial theme on mount
   useEffect(() => {
-    if (!mounted) return;
-    
+    setMounted(true);
     const htmlElement = document.documentElement;
     
-    if (isDarkMode) {
+    // Get the current mode
+    const savedTheme = localStorage.getItem('finance_dashboard_theme');
+    const isCurrentlyDark = savedTheme ? savedTheme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    
+    // Apply immediately
+    if (isCurrentlyDark) {
       htmlElement.classList.add('dark-mode');
       htmlElement.setAttribute('data-theme', 'dark');
     } else {
       htmlElement.classList.remove('dark-mode');
       htmlElement.setAttribute('data-theme', 'light');
     }
+  }, []);
+
+  // Apply theme changes when isDarkMode updates
+  useEffect(() => {
+    const htmlElement = document.documentElement;
+    
+    if (isDarkMode) {
+      htmlElement.classList.add('dark-mode');
+      htmlElement.setAttribute('data-theme', 'dark');
+      document.body.style.background = 'linear-gradient(135deg, #111827 0%, #1f2937 100%)';
+    } else {
+      htmlElement.classList.remove('dark-mode');
+      htmlElement.setAttribute('data-theme', 'light');
+      document.body.style.background = 'linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%)';
+    }
     
     localStorage.setItem('finance_dashboard_theme', isDarkMode ? 'dark' : 'light');
-  }, [isDarkMode, mounted]);
+  }, [isDarkMode]);
 
   const toggleDarkMode = useCallback(() => {
     setIsDarkModeState(prev => !prev);

@@ -1,12 +1,23 @@
 .app {
   min-height: 100vh;
   background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+  transition: background 0.3s ease;
+}
+
+html.dark-mode .app {
+  background: linear-gradient(135deg, #111827 0%, #1f2937 100%) !important;
 }
 
 .main-content {
   padding: 24px;
   max-width: 1400px;
   margin: 0 auto;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+html.dark-mode .main-content {
+  background: transparent;
+  color: #e5e7eb !important;
 }
 
 .nav-button {
