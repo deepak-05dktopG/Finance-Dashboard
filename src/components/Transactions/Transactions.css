@@ -1,0 +1,27 @@
+.transactions-container {
+  animation: fadeIn 0.5s ease-in;
+}
+
+.transactions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.transactions-header .section-title {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .transactions-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .transactions-header .btn {
+    width: 100%;
+  }
+}
