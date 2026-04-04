@@ -174,9 +174,17 @@ html.dark-mode .category-item:hover {
   margin-bottom: 2px;
 }
 
+html.dark-mode .category-name {
+  color: #f0f0f0 !important;
+}
+
 .category-percentage {
   font-size: 12px;
   color: #6b7280;
+}
+
+html.dark-mode .category-percentage {
+  color: #9ca3af !important;
 }
 
 .category-amount {
@@ -201,9 +209,18 @@ html.dark-mode .category-item:hover {
   border-radius: 6px;
 }
 
+html.dark-mode .summary-item {
+  background: rgba(96, 165, 250, 0.1) !important;
+}
+
 .summary-item.total {
   background: #dbeafe;
   border: 1px solid #93c5fd;
+}
+
+html.dark-mode .summary-item.total {
+  background: rgba(96, 165, 250, 0.2) !important;
+  border-color: #60a5fa !important;
 }
 
 .summary-label {
@@ -212,22 +229,42 @@ html.dark-mode .category-item:hover {
   color: #6b7280;
 }
 
+html.dark-mode .summary-label {
+  color: #9ca3af !important;
+}
+
 .summary-value {
   font-size: 14px;
   font-weight: 700;
   color: #1f2937;
 }
 
+html.dark-mode .summary-value {
+  color: #f0f0f0 !important;
+}
+
 .summary-value.income {
   color: #10b981;
+}
+
+html.dark-mode .summary-value.income {
+  color: #34d399 !important;
 }
 
 .summary-value.expense {
   color: #ef4444;
 }
 
+html.dark-mode .summary-value.expense {
+  color: #f87171 !important;
+}
+
 .summary-value.balance {
   color: #3b82f6;
+}
+
+html.dark-mode .summary-value.balance {
+  color: #60a5fa !important;
 }
 
 .tips-card {
@@ -235,6 +272,11 @@ html.dark-mode .category-item:hover {
   border-radius: 8px;
   padding: 20px;
   border-left: 4px solid #f59e0b;
+}
+
+html.dark-mode .tips-card {
+  background: linear-gradient(135deg, #92400e 0%, #b45309 100%) !important;
+  border-left-color: #f59e0b !important;
 }
 
 .tips-list {
@@ -250,6 +292,10 @@ html.dark-mode .category-item:hover {
   padding-left: 24px;
   position: relative;
   line-height: 1.5;
+}
+
+html.dark-mode .tips-list li {
+  color: #fcd34d !important;
 }
 
 .tips-list li:last-child {

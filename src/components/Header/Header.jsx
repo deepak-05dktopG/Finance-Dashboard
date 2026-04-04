@@ -1,7 +1,6 @@
 import './Header.css';
-import DataManagement from '../DataManagement';
 
-function Header({ role, transactions, darkMode }) {
+function Header({ role, darkMode }) {
   return (
     <header className="header">
       <div className="header-container">
@@ -14,8 +13,6 @@ function Header({ role, transactions, darkMode }) {
         </div>
 
         <div className="header-right">
-          <DataManagement transactions={transactions} />
-
           <button
             onClick={darkMode.toggleDarkMode}
             className="btn btn-outline-secondary"

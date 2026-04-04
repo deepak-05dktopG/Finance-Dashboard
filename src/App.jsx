@@ -16,7 +16,7 @@ function App() {
 
   return (
     <div className="app">
-      <Header role={roleHook} transactions={transactionsHook} darkMode={darkModeHook} />
+      <Header role={roleHook} darkMode={darkModeHook} />
       
       <div className="container-fluid main-content">
         <div className="row">

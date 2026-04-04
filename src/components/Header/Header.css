@@ -91,6 +91,11 @@
   color: white;
 }
 
+html.dark-mode .role-dropdown option {
+  background-color: #374151 !important;
+  color: #f0f0f0 !important;
+}
+
 .role-badge {
   padding: 6px 12px;
   border-radius: 20px;
@@ -108,12 +113,22 @@
   display: inline-block;
 }
 
+html.dark-mode .badge-admin {
+  background-color: #f59e0b !important;
+  color: #92400e !important;
+}
+
 .badge-viewer {
   background-color: #cbd5e1;
   color: #1e293b;
   padding: 6px 12px;
   border-radius: 20px;
   display: inline-block;
+}
+
+html.dark-mode .badge-viewer {
+  background-color: #64748b !important;
+  color: #f1f5f9 !important;
 }
 
 @media (max-width: 768px) {
